@@ -3,6 +3,9 @@
 2. Tundra SW4 Dongle
 3. Tundra Tracker Radio only. (Original firmware can be found in SteamVR folder)
 
+# Dump notice
+Keep in mind this also includes calibration values from my tracker that i have dumped from. *This* is always different per tracker!
+
 # HTC VIVE ATSAMG LAYOUT
 ```
  --- 6 code regions ---
@@ -23,7 +26,8 @@
 0:15:50.469 [     reserved ]: 0x0007a000 - 0x00079fff (     0 of      0 bytes used) CRC: 0x00000000 v1
 ```
 
-Dumped with OpenOCD + Jlink
+Dumped with OpenOCD + Jlink.
+
 When this repo helped you, kindly credit me.
 
 #  Attention 
