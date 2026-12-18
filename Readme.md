@@ -1,7 +1,7 @@
 # Dumped RAW firmware from:
 1. HTC Vive Tracker 3.0 (ATSAMG55J19) (NRF52832)
 2. Tundra SW4 Dongle
-3. Tundra Tracker Radio only
+3. Tundra Tracker Radio only. (Original firmware can be found in SteamVR folder)
 
 # HTC VIVE ATSAMG LAYOUT
 ```
