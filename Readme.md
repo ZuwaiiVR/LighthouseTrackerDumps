@@ -24,6 +24,8 @@
 ```
 
 Dumped with OpenOCD + Jlink
+When this repo helped you, kindly credit me.
+
 #  Attention 
 Keep in mind, since AI can reverse engineer firmware files and recreate the entire firmware, Please **beware** of pre-compiled sources. 
 Dongles that connects directly to your USB can act as a ***Bad USB device***. This means it can emulate a keyboard or mouse, running macro's and key events such as entering a script to download malicious software. **This vulnerability is not new.**
