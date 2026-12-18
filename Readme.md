@@ -4,7 +4,7 @@
 3. Tundra Tracker Radio only. (Original firmware can be found in SteamVR folder)
 
 # Dump notice
-Keep in mind this also includes calibration values from my tracker that i have dumped from. *This* is always different per tracker!
+Keep in mind this also includes calibration values from my tracker that i have dumped from. *This* is always different per tracker! Backup your json files through lighthouse or entire flash.
 
 # HTC VIVE ATSAMG LAYOUT
 ```
