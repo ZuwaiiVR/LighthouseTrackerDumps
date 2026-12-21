@@ -1,4 +1,4 @@
-# Dumped RAW firmware from:
+# Dumped RAW firmware through SWD:
 1. (2PYV200) HTC Vive Tracker 2.0 
 2. (2QAB100) HTC Vive Tracker 3.0
 3. Tundra SW4 Dongle
@@ -32,6 +32,9 @@ Watchman v3 Application Version: 1632556731 Date: 2026-12-20 00:55:30 Git: borea
 0:00:00.141 [   scratchpad ]: 0x00058000 - 0x00079fff (     0 of 139264 bytes used) CRC: 0x00000000 v1
 0:00:00.143 [     reserved ]: 0x0007a000 - 0x00079fff (     0 of      0 bytes used) CRC: 0x00000000 v1
 ```
+With some help from Nyabsi!
+
+
 # HTC VIVE 3.0 ATSAMG LAYOUT
 ```
  --- 6 code regions ---
