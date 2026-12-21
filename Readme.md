@@ -1,12 +1,38 @@
 # Dumped RAW firmware from:
-1. HTC Vive Tracker 3.0 (ATSAMG55J19) (NRF52832)
-2. Tundra SW4 Dongle
-3. Tundra Tracker Radio only. (Original firmware can be found in SteamVR folder)
+1. (2PYV200) HTC Vive Tracker 2.0 
+2. (2QAB100) HTC Vive Tracker 3.0
+3. Tundra SW4 Dongle
+4. Tundra Tracker Radio only. (Original firmware can be found in SteamVR folder)
 
 # Dump notice
 Keep in mind this also includes calibration values from my tracker that i have dumped from. *This* is always different per tracker! Backup your json files through lighthouse or entire flash.
-
-# HTC VIVE ATSAMG LAYOUT
+# HTC Vive 2.0 ATSAMG LAYOUT
+```
+Watchman v3 Application Version: 1632556731 Date: 2026-12-20 00:55:30 Git: borealis HWID: 84020006
+0:00:00.000 Board: 0x84020006 Tracker
+0:00:00.001 [twi] twi2
+0:00:00.007 Devices:
+0:00:00.007 [ flash_mcu ] 512 KB (1024 * 512 bytes, 0 pages reserved) @ 0x00400000
+0:00:00.007
+0:00:00.007
+--- 6 code regions ---
+0:00:00.007 0x00412000 - 0x0043edd8   183768 bytes RO code + data
+0:00:00.009 0x20002000 - 0x20002a24     2596 bytes RW
+0:00:00.010 0x20002a28 - 0x2001d9f8   110544 bytes ZI
+0:00:00.011 0x20002000 - 0x20002090      144 bytes RAMFUNCS
+0:00:00.012 0x2001d9f8 - 0x20027c00    41480 bytes free RAM
+0:00:00.014 0x20027c00 - 0x20028000     1024 bytes main() stack
+0:00:00.128 [   bootloader ]: 0x00000000 - 0x00011fff ( 69196 of  73728 bytes used) CRC: 0xb2385904 v1
+0:00:00.128 [  ice40_image ]: 0x00044000 - 0x00057fff ( 69613 of  81920 bytes used) CRC: 0x156ab014 v1
+0:00:00.130 [  application ]: 0x00012000 - 0x00043fff (186364 of 204800 bytes used) CRC: 0xb159b1e5 v1
+0:00:00.132 [     trackpad ]: 0x0007a000 - 0x0007bfff (     0 of   8192 bytes used) CRC: 0x00000000 v1
+0:00:00.134 [  stored_conf ]: 0x0007c000 - 0x0007dfff (  2216 of   8192 bytes used) CRC: 0x00000000 v1
+0:00:00.136 [  descriptors ]: 0x0007e000 - 0x0007ffff (   360 of   8192 bytes used) CRC: 0x00000000 v1
+0:00:00.139 [  hardware_id ]: 0xc0ffeeee - 0xc0fff0ed (     0 of    512 bytes used) CRC: 0x00000000 v1
+0:00:00.141 [   scratchpad ]: 0x00058000 - 0x00079fff (     0 of 139264 bytes used) CRC: 0x00000000 v1
+0:00:00.143 [     reserved ]: 0x0007a000 - 0x00079fff (     0 of      0 bytes used) CRC: 0x00000000 v1
+```
+# HTC VIVE 3.0 ATSAMG LAYOUT
 ```
  --- 6 code regions ---
 0:15:50.443 0x00412000 - 0x00441240   193088 bytes RO code + data
